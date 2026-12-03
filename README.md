@@ -25,3 +25,4 @@ npm start
 - `src/components/LampoMistakeTutor.tsx` — natijalar sahifasidagi Lampo bloki
 - `src/lampo/` — Lampo maskoti, doska, qo'lda chizish va audio pleyer
 - `src/server/lampoService.ts` — `/api/lampo/lesson` (dars) va `/api/lampo/tts` (ovoz)
+# BilimJang
